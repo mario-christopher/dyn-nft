@@ -39,6 +39,11 @@ cd dyn-nft
 # Install dependencies
 yarn install
 
+# Copy .env.example and create .env. Update .env with relevant values
+
+# ensure correct version of node is installed
+nvm use
+
 # Start development server
 yarn dev
 ```
